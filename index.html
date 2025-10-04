@@ -1,0 +1,105 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Цветы от Лукина — Цветочный магазин</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;900&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-wrap">
+        <div class="hero-logo">
+          <h1 class="brand-title">Цветы от Лукина</h1>
+          <div class="brand-sub">Свежие цветы • Быстрая доставка по Москве и МО</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about" class="btn">О нас</a>
+        <a href="#feedback" class="btn">Свяжитесь с нами</a>
+        <a href="#contacts" class="btn">Контакты</a>
+        <a href="catalog.html" class="btn primary">Каталог</a>
+      </nav>
+      <button id="mobile-menu-toggle" class="mobile-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-large">
+      <div class="hero-overlay"></div>
+      <div class="container hero-inner">
+        <div class="hero-left">
+          <h2 class="hero-heading">Профессиональная флористика и надёжная логистика</h2>
+          <p class="hero-text">«Цветы от Лукина» — семейная мастерская флористики, предоставляющая корпоративным и частным клиентам премиальные композиции и быструю доставку по Москве и Московской области. Мы работаем с проверенными поставщиками и гарантируем свежесть каждой партии.</p>
+          <a href="catalog.html" class="btn big primary">Открыть каталог</a>
+        </div>
+        <div class="hero-gallery">
+          <img src="https://images.unsplash.com/photo-1523381294911-8d3cead13475?auto=format&fit=crop&w=800&q=60" alt="flowers 1">
+          <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6?auto=format&fit=crop&w=800&q=60" alt="flowers 2">
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="container about-extended">
+      <h3>О компании</h3>
+      <p class="lead">Мы предоставляем полный спектр флористических услуг: от розничной продажи отдельных цветов до разработки авторских букетов и корпоративных композиций.</p>
+      <div class="about-grid">
+        <div class="card">
+          <h4>Качество</h4>
+          <p>Сотрудничаем только с проверенными теплицами и поставщиками, контролируем свежесть на каждом этапе — от приёмки до упаковки.</p>
+        </div>
+        <div class="card">
+          <h4>Скорость</h4>
+          <p>Оперативная обработка заказов и собственная служба доставки по Москве и Московской области — среднее время доставки от 2 часов в рамках доступных зон.</p>
+        </div>
+        <div class="card">
+          <h4>Профессионализм</h4>
+          <p>Наши флористы имеют профильное образование и опыт работы с крупными мероприятиями — свадьбы, банкеты, корпоративы.</p>
+        </div>
+      </div>
+
+      <div class="company-text">
+        <p>«Цветы от Лукина» — это объединение традиций и современных тенденций флористики. Мы уделяем внимание не только внешнему виду композиции, но и подбору стойких сортов, правильной упаковке и точной логистике. Доставка осуществляется исключительно по Москве и Московской области. Для корпоративных клиентов возможны длительные поставки по договору.</p>
+      </div>
+    </section>
+
+    <section class="gallery container">
+      <h3>Галерея работ</h3>
+      <div class="gallery-grid">
+        <img src="https://source.unsplash.com/800x600/?bouquet,roses" alt="gallery1">
+        <img src="https://source.unsplash.com/800x600/?peony,bouquet" alt="gallery2">
+        <img src="https://source.unsplash.com/800x600/?lily,bouquet" alt="gallery3">
+        <img src="https://source.unsplash.com/800x600/?tulip,bouquet" alt="gallery4">
+      </div>
+    </section>
+
+    <section id="feedback" class="container feedback">
+      <h3>Свяжитесь с нами</h3>
+      <form id="contact-form" class="card contact-card">
+        <label>Ваше имя<input type="text" name="name" required></label>
+        <label>Телефон<input type="tel" name="phone" required></label>
+        <label>Сообщение<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn primary">Отправить</button>
+      </form>
+      <p class="note">Форма в демо-версии работает локально — подключите почтовый обработчик на сервере.</p>
+    </section>
+
+  </main>
+
+  <footer id="contacts" class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>ИП Лукин Иван Иванович</strong><br>
+        Почта: <a href="mailto:delivven1014@mail.ru">delivven1014@mail.ru</a><br>
+        Телефон: <a href="tel:+7-965-157-5777">+7 (965) 157-5777</a>
+      </div>
+      <div>© <span id="year"></span> Цветы от Лукина</div>
+    </div>
+  </footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
