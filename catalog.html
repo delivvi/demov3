@@ -1,0 +1,60 @@
+
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Каталог — Цветы от Лукина</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header small">
+    <div class="container header-inner">
+      <div class="brand-wrap">
+        <div class="hero-logo small">
+          <h1 class="brand-title small">Цветы от Лукина</h1>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html#about" class="btn">О нас</a>
+        <a href="index.html#feedback" class="btn">Свяжитесь с нами</a>
+        <a href="index.html#contacts" class="btn">Контакты</a>
+        <a href="catalog.html" class="btn primary">Каталог</a>
+      </nav>
+      <button id="mobile-menu-toggle-2" class="mobile-toggle">☰</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="catalog-controls">
+      <h1>Каталог цветов</h1>
+      <div class="controls">
+        <label>Сортировать:
+          <select id="sort-select">
+            <option value="default">По умолчанию</option>
+            <option value="price-asc">Дешевле</option>
+            <option value="price-desc">Дороже</option>
+          </select>
+        </label>
+        <div class="cart-summary">
+          <button id="open-cart" class="btn">Корзина (<span id="cart-count">0</span>)</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="products-grid"></section>
+
+    <section class="contacts-bottom">
+      <h2>Контакты</h2>
+      <p>ИП Лукин Иван Иванович — Почта: <a href="mailto:delivven1014@mail.ru">delivven1014@mail.ru</a>, Телефон: <a href="tel:+7-965-157-5777">+7 (965) 157-5777</a></p>
+    </section>
+
+  </main>
+
+  <!-- products must load before cart logic -->
+  <script src="js/products.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
